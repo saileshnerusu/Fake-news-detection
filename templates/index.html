@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake News Detection Search</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="page">
+        <div class="topbar">
+            <div class="logo">FakeCheck</div>
+        </div>
+
+        <div class="search-section">
+            <h1>Fake News Detection Search</h1>
+            <p class="tagline">AI-powered classification using Machine Learning and NLP</p>
+
+            <form method="POST" class="search-form">
+                <textarea name="news" placeholder="Paste news content here..." required>{{ user_text }}</textarea>
+                <button type="submit">Search & Analyze</button>
+            </form>
+        </div>
+
+        {% if result %}
+        <div class="results-container">
+            <div class="search-meta">About 1 result found</div>
+
+            <div class="result-card">
+                <div class="result-url">localhost / fake-news-detection / result</div>
+                <h2 class="result-title">{{ result }}</h2>
+                <p class="result-summary">{{ summary }}</p>
+
+                <div class="info-grid">
+                    <div class="info-box">
+                        <span class="info-label">Prediction</span>
+                        <span class="info-value {{ label_class }}">{{ result }}</span>
+                    </div>
+
+                    <div class="info-box">
+                        <span class="info-label">Confidence</span>
+                        <span class="info-value">{{ confidence }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="related-card">
+                <h3>Analysis Notes</h3>
+                <ul>
+                    <li>The model compares your input with patterns learned from fake and real news datasets.</li>
+                    <li>This is a machine learning prediction, not a live web fact-check.</li>
+                    <li>Results depend on training data quality and text similarity.</li>
+                </ul>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

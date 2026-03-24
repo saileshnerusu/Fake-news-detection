@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+    color: #1f2937;
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.topbar {
+    padding: 20px 40px 10px;
+    border-bottom: 1px solid #e5e7eb;
+    background: #ffffff;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d4ed8;
+}
+
+.search-section {
+    max-width: 1000px;
+    margin: 40px auto 20px;
+    padding: 0 20px;
+}
+
+.search-section h1 {
+    font-size: 44px;
+    color: #1e3a8a;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 18px;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+.search-form textarea {
+    width: 100%;
+    min-height: 160px;
+    border: 1px solid #cbd5e1;
+    border-radius: 18px;
+    padding: 18px;
+    font-size: 22px;
+    resize: vertical;
+    outline: none;
+    background: white;
+}
+
+.search-form textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.search-form button {
+    margin-top: 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 22px;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.search-form button:hover {
+    background: #1d4ed8;
+}
+
+.results-container {
+    max-width: 1000px;
+    margin: 25px auto 40px;
+    padding: 0 20px;
+}
+
+.search-meta {
+    color: #6b7280;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.result-card,
+.related-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 24px;
+    margin-bottom: 18px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.result-url {
+    color: #15803d;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.result-title {
+    font-size: 34px;
+    margin-bottom: 12px;
+    color: #1d4ed8;
+}
+
+.result-summary {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #374151;
+    margin-bottom: 20px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.info-box {
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 16px;
+}
+
+.info-label {
+    display: block;
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.info-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111827;
+}
+
+.info-value.real {
+    color: #166534;
+}
+
+.info-value.fake {
+    color: #991b1b;
+}
+
+.related-card h3 {
+    margin-bottom: 12px;
+    color: #1f2937;
+}
+
+.related-card ul {
+    padding-left: 20px;
+    line-height: 1.8;
+    color: #475569;
+}
